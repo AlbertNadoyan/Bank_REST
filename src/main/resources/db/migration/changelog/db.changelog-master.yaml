@@ -1,0 +1,19 @@
+databaseChangeLog:
+  - include:
+      file: db/migration/changelog/tables/01-create-users.yaml
+  - include:
+      file: db/migration/changelog/tables/02-create-user-roles.yaml
+  - include:
+      file: db/migration/changelog/tables/03-create-cards.yaml
+  - include:
+      file: db/migration/changelog/tables/04-create-card-transfers.yaml
+
+  - include:
+      file: db/migration/changelog/foreign-keys/10-fk-user_roles-user.yaml
+  - include:
+      file: db/migration/changelog/foreign-keys/11-fk-cards-owner.yaml
+  - include:
+      file: db/migration/changelog/foreign-keys/12-fk-transfers-cards.yaml
+
+  - include:
+      file: db/migration/changelog/data/01-insert-admin-user.yaml

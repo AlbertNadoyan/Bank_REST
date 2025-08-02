@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: fk-cards-owner
+      author: NadoyanAlbert
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: cards
+            baseColumnNames: owner_id
+            constraintName: fk_cards_owner
+            referencedTableName: users
+            referencedColumnNames: id

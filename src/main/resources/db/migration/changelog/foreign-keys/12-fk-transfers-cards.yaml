@@ -1,0 +1,17 @@
+databaseChangeLog:
+  - changeSet:
+      id: fk-transfers-cards
+      author: NadoyanAlbert
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: card_transfers
+            baseColumnNames: from_card_id
+            constraintName: fk_transfers_from_card
+            referencedTableName: cards
+            referencedColumnNames: id
+        - addForeignKeyConstraint:
+            baseTableName: card_transfers
+            baseColumnNames: to_card_id
+            constraintName: fk_transfers_to_card
+            referencedTableName: cards
+            referencedColumnNames: id

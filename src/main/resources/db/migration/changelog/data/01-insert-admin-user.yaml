@@ -1,0 +1,29 @@
+databaseChangeLog:
+  - changeSet:
+      id: insert-admin-user
+      author: NadoyanAlbert
+      changes:
+        - insert:
+            tableName: users
+            columns:
+              - column:
+                  name: id
+                  value: d290f1ee-6c54-4b01-90e6-d701748f0851
+              - column:
+                  name: username
+                  value: admin
+              - column:
+                  name: password
+                  value: $2a$12$vkVYDFdnAKpcbZZGUAxZZu0wgiP2x4Gmyi58r7zMChXWwn4YS8tY6 #admin123
+              - column:
+                  name: enabled
+                  valueBoolean: true
+        - insert:
+            tableName: user_roles
+            columns:
+              - column:
+                  name: user_id
+                  value: d290f1ee-6c54-4b01-90e6-d701748f0851
+              - column:
+                  name: role
+                  value: ROLE_ADMIN

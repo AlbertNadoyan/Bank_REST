@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - changeSet:
+      id: fl-user_roles-user
+      author: NadoyanAlbert
+      changes:
+        - addForeignKeyConstraint:
+            baseTableName: user_roles
+            baseColumnNames: user_id
+            constraintName: fk_user_roles_user
+            referencedTableName: users
+            referencedColumnNames: id
